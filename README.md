@@ -4,7 +4,7 @@
 
 <p align="center"><img src="public/openai-ipo-card-20261115.gif" alt="OpenAI IPO Countdown card: 50 DAYS in the middle of the blue galaxy; OpenAI IPO, Ticker TBA · 2027 target, 50d 9h 51m, live timer" width="648"></p>
 
-<p align="center"><b><a href="https://github.com/findastra/ai-ipo-countdown/raw/main/downloads/openai-ipo-countdown.zip">⬇ Download for Windows</a></b></p>
+<p align="center"><b><a href="https://github.com/findastra/ipo-countdown/raw/main/downloads/openai-ipo-countdown.zip">⬇ Download for Windows</a></b></p>
 
 **Needs:** Windows, [Node.js 24 or later](https://nodejs.org/en/download) and the Discord desktop app with activity
 sharing on.
@@ -26,7 +26,7 @@ In the middle of the galaxy, one kind of time at a time: days, then hours, minut
 the title, the time left and Discord's own live timer to the opening bell.
 
 What every button does, and the quirks:
-[ai-ipo-countdown, Buttons & Instructions](https://github.com/findastra/ai-ipo-countdown#buttons--instructions).
+[ipo-countdown, Buttons & Instructions](https://github.com/findastra/ipo-countdown#buttons--instructions).
 
 ## The Date
 
@@ -34,7 +34,7 @@ What every button does, and the quirks:
 on August 19 and to CNBC on November 6), with no exchange or ticker announced. Until there is a date, the count runs to
 the first trading day of 2027, **Monday, January 4**, at the 9:30am opening bell in New York, and the card says
 **Ticker TBA · 2027 target**. When OpenAI announces it, the app's settings take the real date, ticker and exchange
-([how](https://github.com/findastra/ai-ipo-countdown/blob/main/openai-ipo-countdown/README.md#the-date)).
+([how](https://github.com/findastra/ipo-countdown/blob/main/openai-ipo-countdown/README.md#the-date)).
 
 ## The Field Guide
 
@@ -52,7 +52,7 @@ prospectus.
 ## Developer Notes
 
 1. **Where the code is:** the app is built and kept in
-   [findastra/ai-ipo-countdown](https://github.com/findastra/ai-ipo-countdown/tree/main/openai-ipo-countdown),
+   [findastra/ipo-countdown](https://github.com/findastra/ipo-countdown/tree/main/openai-ipo-countdown),
    together with Anthropic IPO Countdown. Report problems and send changes there.
 
 ## Official Artwork
@@ -65,7 +65,7 @@ outer edges, with the count drawn over its core. Approved by Astra on October 30
 
 1. Built with Claude Opus 5.5, from 2026-11-15, together with the count pictures and this page.
 2. Full list: the "Built with" lines in
-   [ai-ipo-countdown's AGENTS.md](https://github.com/findastra/ai-ipo-countdown/blob/main/AGENTS.md).
+   [ipo-countdown's AGENTS.md](https://github.com/findastra/ipo-countdown/blob/main/AGENTS.md).
 
 ## License
 
